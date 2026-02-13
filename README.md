@@ -1,3 +1,19 @@
+
+# Objetivo del Proyecto:
+
+Aplicación en Angular que permite mostrar una lista de posts y gestionar
+reacciones (likes y dislikes) utilizando Angular Signals.
+
+# Descripcion
+
+La aplicación mostrará una lista de publicaciones (posts). Cada post tiene un botón de
+Like y Dislike. Muestra el total general de likes y dislikes obtenidos entre todos los posts.
+
+
+# Autor 
+
+  Dulia Lopez Torrico
+
 # AppContadorLikes
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.2.

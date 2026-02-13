@@ -1,0 +1,17 @@
+<!--<h2 >Posts </h2>-->
+<div class="container my-4">
+    <h2 class="text-primary fw-bold mb-3">Posts </h2>
+    <h3 class="text-success">Total Likes 👍 : {{ actionService.likes() }}</h3>
+    <h3 class="text-danger">Total Dislikes 👎 :{{ actionService.dislikes() }} </h3> 
+ <div class="row">
+   @for(post of posts; track post.id){
+    <div class="col-md-6 col-lg-4 my-2">  
+          <app-card-post [post]="post"></app-card-post>
+    </div>
+  }
+
+ </div>
+</div>
+
+
+    

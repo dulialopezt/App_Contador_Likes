@@ -1,0 +1,25 @@
+
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">{{post.nombre_usuario}}
+    <hr>
+    </h5>
+    <p class="card-text">{{post.post}}</p>
+    <button type="button" 
+    [class]="+(like===true)
+            ?'btn mx-2 btn-primary'
+            :'btn mx-2 btn-outline-primary'"
+    (click)="tooglelike()">Like 👍 </button>
+    
+    @if (dislike===true){
+      <button type="button"  class="btn btn-primary mx-2" (click)="toogleDislike()">DisLike 👎 </button>
+    }
+    @else {
+       <button type="button"  class="btn btn-outline-primary mx-2" (click)="toogleDislike()">DisLike 👎</button>
+    }
+    
+     <!-- <span>{{like}}</span>-->
+
+
+  </div>
+</div>
